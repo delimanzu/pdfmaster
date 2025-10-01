@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# Disallow temporary files and private directories
+Disallow: /uploads/
+Disallow: /converted/
+Disallow: /temp/
+Disallow: /logs/
+Disallow: /node_modules/
+Disallow: /api/
+
+# Allow specific API endpoints for documentation
+Allow: /api/health
+
+# Sitemap location
+Sitemap: https://pdfmaster.com/sitemap.xml
+
+# Crawl delay to prevent overloading
+Crawl-delay: 1
+
+# Special instructions for different bots
+User-agent: Googlebot
+Crawl-delay: 1
+
+User-agent: Bingbot
+Crawl-delay: 2
+
+User-agent: Slurp
+Crawl-delay: 3

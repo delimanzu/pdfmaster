@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDFMaster - Free PDF Converter & Editor Online</title>
+    <meta name="description" content="Convert PDF files to Word, Excel, PowerPoint, and images instantly. Free online PDF converter with no registration required.">
+    <meta name="keywords" content="PDF converter, PDF to Word, PDF to Excel, online PDF tools, free PDF converter, merge PDF, compress PDF, split PDF">
+    <meta name="author" content="PDFMaster">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="PDFMaster - Free PDF Converter Online">
+    <meta property="og:description" content="Transform PDFs instantly with our free online converter. Support for Word, Excel, PowerPoint, and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pdfmaster.com">
+    <meta property="og:image" content="https://pdfmaster.com/images/og-image.jpg">
+    <meta property="og:site_name" content="PDFMaster">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PDFMaster - Free PDF Converter Online">
+    <meta name="twitter:description" content="Transform PDFs instantly with our free online converter. Support for Word, Excel, PowerPoint, and more.">
+    <meta name="twitter:image" content="https://pdfmaster.com/images/twitter-card.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://pdfmaster.com">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "PDFMaster",
+        "description": "Free online PDF converter and editor tool",
+        "url": "https://pdfmaster.com",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "PDF to Word conversion",
+            "PDF to Excel conversion", 
+            "PDF to PowerPoint conversion",
+            "PDF to Images conversion",
+            "Merge PDF files",
+            "Split PDF files",
+            "Compress PDF files",
+            "Password protect PDF"
+        ]
+    }
+    </script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-file-pdf logo-icon"></i>
+                    <span class="logo-text">PDFMaster</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#tools" class="nav-link">Tools</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#pricing" class="nav-link">Pro</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform PDFs Instantly</h1>
+                <p class="hero-subtitle">The fastest way to convert, edit, and manage your PDFs</p>
+                
+                <!-- File Upload Area -->
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                        <h3>Drag & Drop Files</h3>
+                        <p>or Click Here</p>
+                        <small>Supported: PDF, Word, Excel, PowerPoint, Images</small>
+                    </div>
+                    <input type="file" id="fileInput" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.jpg,.jpeg,.png">
+                </div>
+
+                <!-- Quick Tools -->
+                <div class="quick-tools">
+                    <button class="tool-btn" data-tool="pdf-to-word">
+                        <i class="fas fa-file-word"></i>
+                        PDF to Word
+                    </button>
+                    <button class="tool-btn" data-tool="pdf-to-excel">
+                        <i class="fas fa-file-excel"></i>
+                        PDF to Excel
+                    </button>
+                    <button class="tool-btn" data-tool="merge-pdf">
+                        <i class="fas fa-object-group"></i>
+                        Merge PDF
+                    </button>
+                    <button class="tool-btn" data-tool="compress-pdf">
+                        <i class="fas fa-compress-alt"></i>
+                        Compress
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AdSense Banner -->
+    <div class="ad-banner">
+        <div class="ad-container">
+            <!-- Google AdSense Banner 728x90 - Replace with your AdSense code -->
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+            <ins class="adsbygoogle ad-banner-display"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXXXX"
+                 data-ad-slot="XXXXXXXXXX"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            
+            <!-- Fallback ad placeholder for development -->
+            <div class="ad-placeholder" style="display: none;">
+                <span>Advertisement - Replace with AdSense</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tools Section -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <h2 class="section-title">All PDF Tools</h2>
+            <div class="tools-grid">
+                <!-- Convert from PDF -->
+                <div class="tool-category">
+                    <h3 class="category-title">Convert from PDF</h3>
+                    <div class="tool-cards">
+                        <div class="tool-card">
+                            <i class="fas fa-file-word"></i>
+                            <h4>PDF to Word</h4>
+                            <p>Convert PDF to editable Word document</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-file-excel"></i>
+                            <h4>PDF to Excel</h4>
+                            <p>Extract data to Excel spreadsheet</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <h4>PDF to PowerPoint</h4>
+                            <p>Convert to editable presentation</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-image"></i>
+                            <h4>PDF to Images</h4>
+                            <p>Extract pages as JPG or PNG</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Convert to PDF -->
+                <div class="tool-category">
+                    <h3 class="category-title">Convert to PDF</h3>
+                    <div class="tool-cards">
+                        <div class="tool-card">
+                            <i class="fas fa-file-word"></i>
+                            <h4>Word to PDF</h4>
+                            <p>Convert Word documents to PDF</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-file-excel"></i>
+                            <h4>Excel to PDF</h4>
+                            <p>Convert spreadsheets to PDF</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-image"></i>
+                            <h4>Images to PDF</h4>
+                            <p>Combine images into PDF</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-file-alt"></i>
+                            <h4>Text to PDF</h4>
+                            <p>Convert text files to PDF</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manage PDFs -->
+                <div class="tool-category">
+                    <h3 class="category-title">Manage PDFs</h3>
+                    <div class="tool-cards">
+                        <div class="tool-card">
+                            <i class="fas fa-object-group"></i>
+                            <h4>Merge PDF</h4>
+                            <p>Combine multiple PDFs</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-cut"></i>
+                            <h4>Split PDF</h4>
+                            <p>Separate PDF pages</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-compress-alt"></i>
+                            <h4>Compress PDF</h4>
+                            <p>Reduce file size</p>
+                        </div>
+                        <div class="tool-card">
+                            <i class="fas fa-lock"></i>
+                            <h4>Protect PDF</h4>
+                            <p>Add password protection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose PDFMaster?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt feature-icon"></i>
+                    <h3>Lightning Fast</h3>
+                    <p>Convert files in seconds with our optimized processing engine</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h3>100% Secure</h3>
+                    <p>Files are automatically deleted after 1 hour. No data stored</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt feature-icon"></i>
+                    <h3>Works Everywhere</h3>
+                    <p>Access from any device - Windows, Mac, iOS, Android</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-crown feature-icon"></i>
+                    <h3>High Quality</h3>
+                    <p>Perfect formatting preservation with advanced algorithms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-file-pdf"></i>
+                        <span>PDFMaster</span>
+                    </div>
+                    <p>The world's most trusted PDF converter platform</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="#convert">Convert PDF</a></li>
+                        <li><a href="#merge">Merge PDF</a></li>
+                        <li><a href="#compress">Compress PDF</a></li>
+                        <li><a href="#split">Split PDF</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PDFMaster. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

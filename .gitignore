@@ -1,0 +1,8 @@
+node_modules/ 
+uploads/ 
+converted/ 
+temp/ 
+temp/ 
+logs/ 
+.env 
+*.log 
